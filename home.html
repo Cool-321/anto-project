@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HookHome Rentals - Your Perfect Stay</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>HookHome</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="help.html">Help</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="signup.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Find Your Perfect Rental</h1>
+                <p>Discover amazing properties for rent in prime locations. Comfort, style, and convenience all in one place.</p>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <form id="searchForm">
+                        <input type="text" id="searchInput" placeholder="Search by location, property type, or features...">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Featured Rentals</h2>
+            <div class="rentals-grid">
+                <div class="rental-card" onclick="location.href='about.html'">
+                    <img src="lev.jpg" alt="Level5 Downtown Apartment">
+                    <div class="rental-info">
+                        <h3>Level5 Downtown Apartment</h3>
+                        <p>Modern 2-bedroom apartment in the heart of the city with stunning views.</p>
+                        <div class="rental-price">2,500/month</div>
+                    </div>
+                </div>
+                
+                <div class="rental-card" onclick="location.href='about.html'">
+                    <img src="pol.jpg" alt="Winter Villa Beach House">
+                    <div class="rental-info">
+                        <h3>Winter Villa Beach House</h3>
+                        <p>Stunning 4-bedroom beach house with private access to the shoreline.</p>
+                        <div class="rental-price">4,200/month</div>
+                    </div>
+                </div>
+                
+                <div class="rental-card" onclick="location.href='about.html'">
+                    <img src="gt.jpg" alt="Mountain view G-Town">
+                    <div class="rental-info">
+                        <h3>Mountain View G-Town></h3>
+                        <p>Cozy 3-bedroom cabin nestled in the mountains with panoramic views.</p>
+                        <div class="rental-price">1,800/month</div>
+                    </div>
+                </div>
+                
+                <div class="rental-card" onclick="location.href='about.html'">
+                    <img src="kam.jpg" alt="Kamiu Family Home">
+                    <div class="rental-info">
+                        <h3>Kamiu Family Home</h3>
+                        <p>Spacious 5-bedroom home in a quiet neighborhood with a large backyard.</p>
+                        <div class="rental-price">3,200/month</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>HookHome Rentals</h3>
+                    <p>Finding your perfect rental home has never been easier.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="help.html">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <p>123 Rental Street, Embu</p>
+                    <p>info@hookhome.com</p>
+                    <p>+254 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 HookHome Rentals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
